@@ -39,3 +39,17 @@ build/
 
 # Logs
 *.log
+
+# Large local files / installers
+*.appx
+*.tar.gz
+*.vhdx
+alpine-wsl/
+
+# Nested repositories, managed separately
+firecrawl/
+open skll/
+git2/
+
+# WSL install transcript
+wsl_install.log
